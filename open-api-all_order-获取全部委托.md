@@ -84,5 +84,6 @@
 
 ## 虚拟币编号 
 * 虚拟币编号：btc ；xxx-cny： btccny ；  xxx-btc：---；  xxx-usdt ： btcusdt
-* 虚拟币编号：eth ；xxx-cny： ethcny ；  xxx-btc：ethbtc；  xxx-usdt ： ethusdt     
+* 虚拟币编号：eth ；xxx-cny： ethcny ；  xxx-btc：ethbtc；  xxx-usdt ： ethusdt    
+
 
