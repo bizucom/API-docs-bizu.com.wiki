@@ -17,8 +17,9 @@ time = 1516007245;`<br/>`
 `sign=MD5(string+secretKey)`
 
 2、post请求参数采用表单格式提交数据 <br>
-`content-type:application/x-www-form-urlencoded` ``<br/>``
-3、post请求参数采用表单格式提交数据 <br/>
+`content-type:application/x-www-form-urlencoded ` 
+<br/>
+3. post请求参数采用表单格式提交数据 <br/>
 `content-type:application/x-www-form-urlencoded` 
 <br/>
 4、错误码 <br/>
