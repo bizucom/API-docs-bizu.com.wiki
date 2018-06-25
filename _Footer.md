@@ -1,1 +1,1 @@
- [Back Home]()
+ [Back Home](https://github.com/bizukex/API-docs-bizu.com/wiki)
