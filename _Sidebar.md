@@ -14,11 +14,3 @@
 * [WS行情（ws://stagingqa.365os.com/kline-api/ws） 订阅-K线行情API](https://github.com/bizukex/API-docs-bizu.com/wiki/WS%E8%A1%8C%E6%83%85%EF%BC%88ws:--stagingqa.365os.com-kline-api-ws%EF%BC%89-API)
 
 
-<ul>
-   <li>一级标题
-    <ul>
-     <li>耳机</i>
-</ul>
-</li>
-   
-</ul>
