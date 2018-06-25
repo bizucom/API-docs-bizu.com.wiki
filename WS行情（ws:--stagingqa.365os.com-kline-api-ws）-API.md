@@ -1,8 +1,8 @@
  # 订阅-K线行情
  ws://stagingqa.365os.com/kline-api/ws 
-<i>斜体字</i>
-### 请求
-#
+ <br/>
+<i>请求</i>
+
 ```
 {
    "event":"sub",
@@ -15,8 +15,8 @@
 
 ```
 
-#
-### 返回订阅状态1次
+<i>返回订阅状态1次</i>
+
 ```
 {
     "event_rep":"subed",
@@ -27,8 +27,9 @@
 }
 
 ```
-#
-### 持续返回订阅消息
+
+<i>持续返回订阅消息</i>
+
 ```
 { 
     "channel":"market_$base$quote_kline_[1min/5min/15min/30min/60min/1day/1week/1month]",//订阅的交易对行情 $base$quote表示btckrw等 
@@ -49,7 +50,8 @@
 # 订阅-前24小时行情
 ws://stagingqa.365os.com/kline-api/ws
 
-### 请求
+<i>请求</i>
+
 ```
 {
     "event":"sub",
@@ -61,7 +63,8 @@ ws://stagingqa.365os.com/kline-api/ws
 
 ```
 
-### 返回订阅状态1次
+<i>返回订阅状态1次</i>
+ 
 ```
 {
     "event_rep":"subed",
@@ -73,7 +76,8 @@ ws://stagingqa.365os.com/kline-api/ws
 
 ```
 
-### 持续返回订阅消息
+<i>持续返回订阅消息</i>
+ 
 ```
 { 
     "channel":"market_$base$quote_ticker",//订阅的交易对行情$base$quote表示btckrw等 
@@ -95,7 +99,9 @@ ws://stagingqa.365os.com/kline-api/ws
 
 # 订阅-实时成交信息
 ws://stagingqa.365os.com/kline-api/ws
-### 请求
+
+<i>请求</i>
+
 ```
 {
     "event":"sub",
@@ -107,7 +113,8 @@ ws://stagingqa.365os.com/kline-api/ws
 
 ```
 
-#### 返回订阅状态1次
+<i>返回订阅状态1次</i>
+
 ```
 {
     "event_rep":"subed",
@@ -118,7 +125,8 @@ ws://stagingqa.365os.com/kline-api/ws
 }
 ```
 
-#### 持续返回订阅消息
+<i>持续返回订阅消息</i>
+
 ```
 { 
       "channel":"market_$base$quote_trade_ticker",//订阅的交易对行情$base$quote表示btckrw等 
@@ -153,7 +161,8 @@ ws://stagingqa.365os.com/kline-api/ws
 
 # 订阅-深度盘口
 ws://stagingqa.365os.com/kline-api/ws
-### 请求
+<i>请求</i>
+
 ````
 {
     "event":"sub",
@@ -167,7 +176,8 @@ ws://stagingqa.365os.com/kline-api/ws
 
 ````
 
-###  返回订阅状态1次
+<i>返回订阅状态1次</i>
+
 ```
 {
    "event_rep":"subed",
@@ -180,7 +190,8 @@ ws://stagingqa.365os.com/kline-api/ws
 
 ```
 
-### 持续返回订阅消息
+<i>持续返回订阅消息</i>
+
 ```
 { 
    "channel":"market_$base$quote_depth_step[0-2]",//$base$quote表示btckrw等,深度有3个维度，0、1、2 
@@ -201,7 +212,8 @@ ws://stagingqa.365os.com/kline-api/ws
 
 # 请求-K线历史数据
 ws://stagingqa.365os.com/kline-api/ws
-### 请求
+ <i>请求</i>
+
 ```
 {
     "event":"req",
@@ -212,7 +224,8 @@ ws://stagingqa.365os.com/kline-api/ws
 
 ```
 
-### 返回一次历史数据
+<i>返回一次历史数据</i>
+
 ```
 { 
     "event_rep":"rep",
@@ -245,7 +258,8 @@ ws://stagingqa.365os.com/kline-api/ws
 
 # 请求-成交历史数据
 ws://stagingqa.365os.com/kline-api/ws
-###  请求
+<i>请求</i>
+
 ```
 {
    "event":"req",
@@ -257,7 +271,8 @@ ws://stagingqa.365os.com/kline-api/ws
 
 ```
 
-### 直接返回成交信息
+<i>直接返回成交信息</i>
+
 ```
 { 
    "event_rep":"rep",
