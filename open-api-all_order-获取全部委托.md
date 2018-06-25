@@ -1,15 +1,13 @@
 # /open/api/all_order-获取全部委托 <br/>
-#### /open/api/all_order (get)：已成交和已取消
-| 参数 | 填写类型 | 说明 |
-| ----- | :----: | ----: |
-|symbol |必填|市场标记，btcusdt，详情看下面|
-|pageSize|选填|页面大小|
-|page|选填|页码|
-|api_key|必填|api_key|
-|time|必填|时间戳|
-|sign|必填|签名|
 <table>
-    <tr></tr>
+    <tr><td colspan="3">/open/api/all_order (get)：已成交和已取消</td></tr>
+    <tr><td>参数 </td><td>填写类型</td><td>说明</td></tr>
+    <tr><td>symbol</td><td>必填</td><td>市场标记，btcusdt，详情看下面</td></tr>
+    <tr><td>pageSize </td><td>选填</td><td>页面大小</td></tr>
+    <tr><td>page </td><td>选填 </td><td>页码</td></tr>
+    <tr><td>api_key </td><td>必填 </td><td>api_key</td></tr>
+    <tr><td>time</td><td>必填</td><td>时间戳</td></tr>
+    <tr><td>sign</td><td>必填</td><td>签名</td></tr>
 </table>
 
 #### 返回
