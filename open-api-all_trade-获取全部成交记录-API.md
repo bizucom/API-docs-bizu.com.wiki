@@ -1,4 +1,4 @@
-# /open/api/all_trade-获取全部成交记录
+
 <table>
     <tr><td colspan="3">/open/api/all_trade (get)：有成交的订单</td></tr>
     <tr>
