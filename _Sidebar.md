@@ -1,5 +1,5 @@
 * [/open/api/all_order-获取全部委托 API](https://github.com/bizukex/API-docs-bizu.com/wiki/open-api-all_order-%E8%8E%B7%E5%8F%96%E5%85%A8%E9%83%A8%E5%A7%94%E6%89%98-API)
-* [/open/api/all_trade-获取全部成交记录API]()
+* [/open/api/all_trade-获取全部成交记录API](https://github.com/bizukex/API-docs-bizu.com/wiki/-open-api-all_trade-%E8%8E%B7%E5%8F%96%E5%85%A8%E9%83%A8%E6%88%90%E4%BA%A4%E8%AE%B0%E5%BD%95-API)
 * [/open/api/cancel_order-取消委托单API]()
 * [/open/api/common/symbols 查询系统支持的所有交易对及精度API]()
 * [/open/api/create_order-创建订单API]()
