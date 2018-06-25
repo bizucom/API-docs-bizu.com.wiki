@@ -1,6 +1,6 @@
  # 订阅-K线行情
  ws://stagingqa.365os.com/kline-api/ws 
- <br/>
+ 
 <i>请求</i>
 
 ```
@@ -161,6 +161,7 @@ ws://stagingqa.365os.com/kline-api/ws
 
 # 订阅-深度盘口
 ws://stagingqa.365os.com/kline-api/ws
+
 <i>请求</i>
 
 ````
@@ -212,6 +213,7 @@ ws://stagingqa.365os.com/kline-api/ws
 
 # 请求-K线历史数据
 ws://stagingqa.365os.com/kline-api/ws
+
  <i>请求</i>
 
 ```
@@ -258,6 +260,7 @@ ws://stagingqa.365os.com/kline-api/ws
 
 # 请求-成交历史数据
 ws://stagingqa.365os.com/kline-api/ws
+
 <i>请求</i>
 
 ```
