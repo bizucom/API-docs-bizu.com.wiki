@@ -11,7 +11,7 @@
 * [/open/api/market-获取各个币对的最新成交价API](https://github.com/bizukex/API-docs-bizu.com/wiki/open-api-market-%E8%8E%B7%E5%8F%96%E5%90%84%E4%B8%AA%E5%B8%81%E5%AF%B9%E7%9A%84%E6%9C%80%E6%96%B0%E6%88%90%E4%BA%A4%E4%BB%B7-API)
 * [/open/api/new_order-获取当前委托API](https://github.com/bizukex/API-docs-bizu.com/wiki/open-api-new_order-%E8%8E%B7%E5%8F%96%E5%BD%93%E5%89%8D%E5%A7%94%E6%89%98-API)
 * [/open/api/order_info-获取订单详情API](https://github.com/bizukex/API-docs-bizu.com/wiki/open-api-order_info-%E8%8E%B7%E5%8F%96%E8%AE%A2%E5%8D%95%E8%AF%A6%E6%83%85-API)
-* [/open/api/user/account-资产余额API](https://github.com/bizukex/API-docs-bizu.com/wiki/-open-api-user-account-%E8%B5%84%E4%BA%A7%E4%BD%99%E9%A2%9D-API)
+* [/open/api/user/account-资产余额API](https://github.com/bizukex/API-docs-bizu.com/wiki/open-api-user-account-%E8%B5%84%E4%BA%A7%E4%BD%99%E9%A2%9D-API)
 * [WS行情（ws://stagingqa.365os.com/kline-api/ws） 订阅-K线行情API](https://github.com/bizukex/API-docs-bizu.com/wiki/WS%E8%A1%8C%E6%83%85%EF%BC%88ws:--stagingqa.365os.com-kline-api-ws%EF%BC%89-API)
 
 
