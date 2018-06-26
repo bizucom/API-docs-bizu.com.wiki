@@ -1,7 +1,7 @@
 
 ## 该接口不进行签名校验
 <table>
-    <tr><td colspan="3">/open/api/get_records(get)：获取K线数据</td></tr>
+    <tr><td colspan="3">https://api.bizu.com/exchange-open-api/open/api/get_records(get)：获取K线数据</td></tr>
     <tr><td>参数</td><td>填写类型</td><td>说明</td></tr>
     <tr><td>symbol</td><td>必填</td><td>市场标记，bchbtc，详情看下面</td></tr>
     <tr><td>period</td><td>必填</td><td>单位为分钟，比喻1分钟则为1，一天则为1440</td></tr>
