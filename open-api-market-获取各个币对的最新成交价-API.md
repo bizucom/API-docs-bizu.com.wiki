@@ -1,6 +1,6 @@
 
 <table>
-    <tr><td colspan="3">/open/api/market (get)：</td></tr>
+    <tr><td colspan="3">https://api.bizu.com/exchange-open-api/open/api/market (get)：</td></tr>
     <tr><td>参数 </td><td>填写类型</td><td>说明</td></tr>
     <tr><td>api_key </td><td>必填</td><td>api_key</td></tr>
     <tr><td>time </td><td>必填 </td><td>时间戳</td></tr>
