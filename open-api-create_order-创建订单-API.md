@@ -1,6 +1,6 @@
 
 <table>
-    <tr><td colspan="3">/open/api/create_order (post)</td></tr>
+    <tr><td colspan="3">https://api.bizu.com/exchange-open-api/open/api/create_order (post)</td></tr>
     <tr><td>参数</td><td>填写类型</td><td>说明</td></tr>
     <tr><td>side</td><td>必填</td><td>买卖方向BUY、SELL</td></tr>
     <tr><td>type</td><td>必填</td><td>挂单类型，1:限价委托、2:市价委托</td></tr>
