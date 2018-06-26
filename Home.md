@@ -5,7 +5,7 @@
 - [/open/api/getAllTicker 获取当前所有行情 API](https://github.com/bizukex/API-docs-bizu.com/wiki/open-api-getAllTicker-%E8%8E%B7%E5%8F%96%E5%BD%93%E5%89%8D%E6%89%80%E6%9C%89%E8%A1%8C%E6%83%85-API)
 - [/open/api/get_ticker 获取当前行情API](https://github.com/bizukex/API-docs-bizu.com/wiki/open-api-get_ticker-%E8%8E%B7%E5%8F%96%E5%BD%93%E5%89%8D%E8%A1%8C%E6%83%85-API)
 - [ /open/api/get_trades 获取行情成交记录API](https://github.com/bizukex/API-docs-bizu.com/wiki/open-api-get_trades-%E8%8E%B7%E5%8F%96%E8%A1%8C%E6%83%85%E6%88%90%E4%BA%A4%E8%AE%B0%E5%BD%95-API)
-- [/open/api/get_records 获取K线数据API](https://github.com/bizukex/API-docs-bizu.com/wiki/-open-api-get_records-%E8%8E%B7%E5%8F%96K%E7%BA%BF%E6%95%B0%E6%8D%AE-API)
+- [/open/api/get_records 获取K线数据API](https://github.com/bizukex/API-docs-bizu.com/wiki/open-api-get_records-%E8%8E%B7%E5%8F%96K%E7%BA%BF%E6%95%B0%E6%8D%AE-API)
 - [WS行情（ws://stagingqa.365os.com/kline-api/ws） 订阅-K线行情API](https://github.com/bizukex/API-docs-bizu.com/wiki/WS%E8%A1%8C%E6%83%85%EF%BC%88ws:--stagingqa.365os.com-kline-api-ws%EF%BC%89-API)
 
 ### Trading API
