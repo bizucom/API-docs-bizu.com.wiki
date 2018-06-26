@@ -1,6 +1,6 @@
 
 <table>
-    <tr><td colspan="3">/open/api/all_trade (get)：有成交的订单</td></tr>
+    <tr><td colspan="3">https://api.bizu.com/exchange-open-api/open/api/all_trade (get)：有成交的订单</td></tr>
     <tr>
       <td>参数</td>
       <td>填写类型</td>
