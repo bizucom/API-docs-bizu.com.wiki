@@ -1,7 +1,7 @@
 * [/open/api/getAllTicker 获取当前所有行情 API](https://github.com/bizukex/API-docs-bizu.com/wiki/open-api-getAllTicker-%E8%8E%B7%E5%8F%96%E5%BD%93%E5%89%8D%E6%89%80%E6%9C%89%E8%A1%8C%E6%83%85-API)
 * [/open/api/get_ticker 获取当前行情API](https://github.com/bizukex/API-docs-bizu.com/wiki/open-api-get_ticker-%E8%8E%B7%E5%8F%96%E5%BD%93%E5%89%8D%E8%A1%8C%E6%83%85-API)
 * [/open/api/all_order-获取全部委托 API](https://github.com/bizukex/API-docs-bizu.com/wiki/open-api-all_order-%E8%8E%B7%E5%8F%96%E5%85%A8%E9%83%A8%E5%A7%94%E6%89%98-API)
-* [/open/api/all_trade-获取全部成交记录API](https://github.com/bizukex/API-docs-bizu.com/wiki/-open-api-all_trade-%E8%8E%B7%E5%8F%96%E5%85%A8%E9%83%A8%E6%88%90%E4%BA%A4%E8%AE%B0%E5%BD%95-API)
+* [/open/api/all_trade-获取全部成交记录API](https://github.com/bizukex/API-docs-bizu.com/wiki/open-api-all_trade-%E8%8E%B7%E5%8F%96%E5%85%A8%E9%83%A8%E6%88%90%E4%BA%A4%E8%AE%B0%E5%BD%95-API)
 * [/open/api/cancel_order-取消委托单API](https://github.com/bizukex/API-docs-bizu.com/wiki/open-api-cancel_order-%E5%8F%96%E6%B6%88%E5%A7%94%E6%89%98%E5%8D%95-API)
 * [/open/api/common/symbols 查询系统支持的所有交易对及精度API](https://github.com/bizukex/API-docs-bizu.com/wiki/open-api-common-symbols-%E6%9F%A5%E8%AF%A2%E7%B3%BB%E7%BB%9F%E6%94%AF%E6%8C%81%E7%9A%84%E6%89%80%E6%9C%89%E4%BA%A4%E6%98%93%E5%AF%B9%E5%8F%8A%E7%B2%BE%E5%BA%A6-API)
 * [/open/api/create_order-创建订单API](https://github.com/bizukex/API-docs-bizu.com/wiki/-open-api-create_order-%E5%88%9B%E5%BB%BA%E8%AE%A2%E5%8D%95-API)
