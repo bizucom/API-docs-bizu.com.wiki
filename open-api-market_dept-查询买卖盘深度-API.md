@@ -1,7 +1,7 @@
 
 ### 改接口不进行签名校验
 <table>
-  <tr><td colspan="3">/open/api/market_dept (get)：</td></tr>
+  <tr><td colspan="3">https://api.bizu.com/exchange-open-api/open/api/market_dept (get)：</td></tr>
   <tr><td>参数 </td><td>填写类型</td><td>说明</td></tr>
   <tr><td>symbol </td><td>必填</td><td>市场标记，ethbtc，详情看下面</td></tr>
   <tr><td>type </td><td>必填 </td><td>深度类型，step0, step1, step2（合并深度0-2）；step0时，精度最高</td></tr>
