@@ -1,7 +1,7 @@
 
 # Bizu openAPI
 ## 目录
-### Quotation API
+### Market API
 - [/open/api/getAllTicker 获取当前所有行情 API](https://github.com/bizukex/API-docs-bizu.com/wiki/open-api-getAllTicker-%E8%8E%B7%E5%8F%96%E5%BD%93%E5%89%8D%E6%89%80%E6%9C%89%E8%A1%8C%E6%83%85-API)
 - [/open/api/get_ticker 获取当前行情API](https://github.com/bizukex/API-docs-bizu.com/wiki/open-api-get_ticker-%E8%8E%B7%E5%8F%96%E5%BD%93%E5%89%8D%E8%A1%8C%E6%83%85-API)
 - [ /open/api/get_trades 获取行情成交记录API](https://github.com/bizukex/API-docs-bizu.com/wiki/open-api-get_trades-%E8%8E%B7%E5%8F%96%E8%A1%8C%E6%83%85%E6%88%90%E4%BA%A4%E8%AE%B0%E5%BD%95-API)
