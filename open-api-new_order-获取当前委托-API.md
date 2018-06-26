@@ -1,6 +1,6 @@
 
 <table>
-    <tr><td colspan="3">/open/api/new_order (get)：包括未成交和正在成交的委托</td></tr>
+    <tr><td colspan="3">https://api.bizu.com/exchange-open-api/open/api/new_order (get)：包括未成交和正在成交的委托</td></tr>
     <tr><td>参数</td><td>填写类型</td><td>说明</td></tr>
     <tr><td>symbol </td><td>必填 </td><td>市场标记，btcusdt，详情看下面</td></tr>
     <tr><td>pageSize </td><td>选填 </td><td>页面大小</td></tr>
