@@ -1,6 +1,6 @@
 
 <table>
-    <tr><td colspan="3">/open/api/common/symbols(get)：</td></tr>
+    <tr><td colspan="3">https://api.bizu.com/exchange-open-api/open/api/common/symbols(get)：</td></tr>
     <tr><td>参数</td><td>填写类型</td><td>说明</td></tr>
     <tr><td>无</td><td></td><td></td></tr>
   </table>
